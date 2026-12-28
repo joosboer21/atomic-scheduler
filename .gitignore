@@ -1,0 +1,8 @@
+bin/
+*.test
+__pycache__/
+*.swo
+tmp/
+dist/
+target/
+.vscode/
